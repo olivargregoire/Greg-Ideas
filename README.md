@@ -5,7 +5,7 @@ I am 2025 graduated engineer from **ENSEEIHT** engineering school.
 This is my GitHub portfolio. This repository contains a few projects I have
 done during my free time and during engineering school — anything I want to
 present or experiment with, from homelab and infrastructure setups to security, identity
-and cloud concepts, to projects than I have done related to my work, and taht 
+and cloud concepts, to projects than I have done related to my work. I am currently preparing Hack the box CPTS certification to strengthen my offensive skills and the CKA for the infrastructure skills.   
 
 ##  Where is what?
 
