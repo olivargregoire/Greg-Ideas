@@ -1,6 +1,6 @@
 # Hello!
 
-I am 2025 graduated engineer from **ENSEEIHT** engineering school.
+I am 2025 graduated engineer from **ENSEEIHT** engineering school and currently working in a Security Engineering team.  
 
 This is my GitHub portfolio. This repository contains a few projects I have
 done during my free time and during engineering school — anything I want to
