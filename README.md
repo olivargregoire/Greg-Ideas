@@ -23,6 +23,9 @@ find your way around (I basically write things down to actually understand them)
   learning project, heart disease detection with ML, and AI agent (my attempt
   at building my own Claude-Code-like tool, and to secure it).
 - **`CPTS/`** — notes and service enumeration stuff from my CPTS pentesting prep.
+- **`Wiz EKS Cluster Games/`** — my write-ups for Wiz's EKS CTF: five challenges
+  going from a compromised pod to Kubernetes secrets, container registries, the
+  node's IAM role and finally IRSA abuse to reach an AWS role.
 - **`Mini Local App Architecure/`** — a small hands-on multi-container setup
   (nginx + two apps + a db) to play with local app architecture.
 - **`Create and Start a Container Manually With runc/`** — a write-up where I
